@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-01T05:55:57+00:00",
+  "last_scan": "2026-12-01T13:55:53+00:00",
   "scan_trigger": "scheduled",
   "budget_eur": 200,
   "offers": [
@@ -17,7 +17,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:52:58+00:00",
+      "observed_at": "2026-12-01T13:52:59+00:00",
       "current": true,
       "history": [
         {
@@ -42,7 +42,7 @@
       "speed_mhz": null,
       "cas_latency": 17,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:55+00:00",
+      "observed_at": "2026-12-01T13:54:52+00:00",
       "current": true,
       "history": [
         {
@@ -67,7 +67,7 @@
       "speed_mhz": null,
       "cas_latency": null,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:03+00:00",
+      "observed_at": "2026-12-01T13:55:00+00:00",
       "current": true,
       "history": [
         {
@@ -92,7 +92,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:45+00:00",
+      "observed_at": "2026-12-01T13:53:42+00:00",
       "current": true,
       "history": [
         {
@@ -122,7 +122,7 @@
       "speed_mhz": null,
       "cas_latency": null,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:19+00:00",
+      "observed_at": "2026-12-01T13:55:16+00:00",
       "current": true,
       "history": [
         {
@@ -147,7 +147,7 @@
       "speed_mhz": null,
       "cas_latency": null,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:52:53+00:00",
+      "observed_at": "2026-12-01T13:52:55+00:00",
       "current": true,
       "history": [
         {
@@ -172,7 +172,7 @@
       "speed_mhz": null,
       "cas_latency": 15,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:52:50+00:00",
+      "observed_at": "2026-12-01T13:52:53+00:00",
       "current": true,
       "history": [
         {
@@ -202,7 +202,7 @@
       "speed_mhz": 2400,
       "cas_latency": 12,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:40+00:00",
+      "observed_at": "2026-12-01T13:53:36+00:00",
       "current": true,
       "seller_status": "marketplace",
       "seller_evidence": "page",
@@ -231,7 +231,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:26+00:00",
+      "observed_at": "2026-12-01T13:53:20+00:00",
       "current": true,
       "seller_status": "marketplace",
       "seller_evidence": "page",
@@ -260,7 +260,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:31+00:00",
+      "observed_at": "2026-12-01T13:53:25+00:00",
       "current": true,
       "history": [
         {
@@ -325,7 +325,7 @@
       "speed_mhz": 3600,
       "cas_latency": null,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:34+00:00",
+      "observed_at": "2026-12-01T13:54:33+00:00",
       "current": true,
       "seller_status": "marketplace",
       "seller_evidence": "page",
@@ -354,7 +354,7 @@
       "speed_mhz": null,
       "cas_latency": 22,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:10+00:00",
+      "observed_at": "2026-12-01T13:55:07+00:00",
       "current": true,
       "history": [
         {
@@ -379,7 +379,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:12+00:00",
+      "observed_at": "2026-12-01T13:54:11+00:00",
       "current": true,
       "history": [
         {
@@ -409,7 +409,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:58+00:00",
+      "observed_at": "2026-12-01T13:53:58+00:00",
       "current": true,
       "history": [
         {
@@ -459,7 +459,7 @@
       "speed_mhz": null,
       "cas_latency": 22,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:28+00:00",
+      "observed_at": "2026-12-01T13:53:22+00:00",
       "current": true,
       "history": [
         {
@@ -484,7 +484,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:27+00:00",
+      "observed_at": "2026-12-01T13:54:24+00:00",
       "current": true,
       "history": [
         {
@@ -514,7 +514,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:04+00:00",
+      "observed_at": "2026-12-01T13:55:01+00:00",
       "current": true,
       "history": [
         {
@@ -539,7 +539,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -572,6 +572,56 @@
       "alerted_price_eur": null
     },
     {
+      "id": "24dc75822c9e214b",
+      "store": "Chipman",
+      "url": "https://chipman.pt/memorias-ram-ddr4/g-skill-kit-memoria-ram-aegis-f4-3200c16d-32gis-3200",
+      "title": "Kit Memória RAM G.SKILL Aegis F4-3200C16D-32GIS (3200 MHz - 32 GB - DIMM)",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 261.9,
+      "price_eur": 261.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": null,
+      "source": "Primary product price (HTML fallback)",
+      "observed_at": "2026-12-01T13:54:03+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-11T13:54:08+00:00",
+          "price_eur": 258.31,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-23T05:54:09+00:00",
+          "price_eur": 249.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:53:58+00:00",
+          "price_eur": 244.71,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:54:02+00:00",
+          "price_eur": 250.15,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:54:05+00:00",
+          "price_eur": 271.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:54:03+00:00",
+          "price_eur": 261.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
       "id": "e7f69f1c5ef67ea1",
       "store": "Castro Electrónica",
       "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-viper-steel-pvs432g320c6k-32gb-2x16gb-ddr4-3200mhz-cl16--patriot-memory",
@@ -585,7 +635,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:02+00:00",
+      "observed_at": "2026-12-01T13:54:59+00:00",
       "current": true,
       "history": [
         {
@@ -635,7 +685,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:38+00:00",
+      "observed_at": "2026-12-01T13:54:37+00:00",
       "current": true,
       "history": [
         {
@@ -670,7 +720,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -716,7 +766,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:54+00:00",
+      "observed_at": "2026-12-01T13:55:51+00:00",
       "current": true,
       "history": [
         {
@@ -756,7 +806,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -787,7 +837,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -1033,12 +1083,87 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:56+00:00",
+      "observed_at": "2026-12-01T13:54:53+00:00",
       "current": true,
       "history": [
         {
           "at": "2026-11-11T21:55:13+00:00",
           "price_eur": 266.9,
+          "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "86519a4f785fd7a0",
+      "store": "PCDIGA",
+      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-teamgroup-t-force-vulcan-z-16gb-1x16gb-ddr4-3200mhz-intel-xmp-cl16-16-20-20-40-1-35v-cinzenta-tlzgd416g3200hc16f01-765441654174",
+      "title": "Memória RAM UDIMM TEAMGROUP T-Force Vulcan Z 16GB (1x16GB) DDR4-3200MHz (Intel XMP) CL16 (16-20-20-40) 1.35V Cinzenta",
+      "configuration": "single_pair",
+      "units_to_buy": 2,
+      "unit_price_eur": 134.9,
+      "price_eur": 269.8,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:53:57+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:33:09+00:00",
+          "price_eur": 269.8,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "b2675531269a1222",
+      "store": "PCDIGA",
+      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr4-3200mhz-intel-xmp-cl16-16-20-20-40-1-35v-branca-tf4d432g3200hc16fdc01-765441654570",
+      "title": "Memória RAM UDIMM TEAMGROUP T-Force Delta RGB 32GB (2x16GB) DDR4-3200MHz (Intel XMP) CL16 (16-20-20-40) 1.35V Branca",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 269.9,
+      "price_eur": 269.9,
+      "stock": "in_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:52:52+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:00:01+00:00",
+          "price_eur": 269.9,
+          "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "be5240e33b6d22ad",
+      "store": "Globaldata",
+      "url": "https://www.globaldata.pt/v-color-kit-32gb-2-x-16gb-ddr4-3200mhz-prism-pro-rgb-preto-cl16/TL1632816C-E6PRKWK.html",
+      "title": "V-Color Kit 32GB (2 x 16GB) DDR4 3200MHz Prism Pro RGB Preto CL16",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 269.9,
+      "price_eur": 269.9,
+      "stock": "in_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:53:59+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-26T21:53:58+00:00",
+          "price_eur": 269.9,
           "stock": "in_stock"
         }
       ],
@@ -1051,14 +1176,14 @@
       "title": "Memória RAM UDIMM Aegis 32GB (2x16GB) DDR4-3000MHz (Intel XMP) CL16 1.35V (Preta) - G.SKILL",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 267.39,
-      "price_eur": 267.39,
+      "unit_price_eur": 269.99,
+      "price_eur": 269.99,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer catalogue price (verify product page)",
-      "observed_at": "2026-12-01T05:52:40+00:00",
+      "observed_at": "2026-12-01T13:52:41+00:00",
       "current": true,
       "catalogue_only": true,
       "history": [
@@ -1116,216 +1241,75 @@
           "at": "2026-11-25T13:52:41+00:00",
           "price_eur": 267.39,
           "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:52:41+00:00",
+          "price_eur": 269.99,
+          "stock": "unknown"
         }
       ],
       "alerted_price_eur": null
     },
     {
-      "id": "86519a4f785fd7a0",
-      "store": "PCDIGA",
-      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-teamgroup-t-force-vulcan-z-16gb-1x16gb-ddr4-3200mhz-intel-xmp-cl16-16-20-20-40-1-35v-cinzenta-tlzgd416g3200hc16f01-765441654174",
-      "title": "Memória RAM UDIMM TEAMGROUP T-Force Vulcan Z 16GB (1x16GB) DDR4-3200MHz (Intel XMP) CL16 (16-20-20-40) 1.35V Cinzenta",
+      "id": "696f4c92420e0bc8",
+      "store": "Chipman",
+      "url": "https://chipman.pt/memorias-ram-ddr4/apacer-memoria-ram-el-16g21-gsh-3200-mhz-16-gb-dimm",
+      "title": "Memória RAM APACER EL.16G21.GSH (3200 MHz - 16 GB - DIMM)",
       "configuration": "single_pair",
       "units_to_buy": 2,
-      "unit_price_eur": 134.9,
-      "price_eur": 269.8,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:57+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:33:09+00:00",
-          "price_eur": 269.8,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "b2675531269a1222",
-      "store": "PCDIGA",
-      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr4-3200mhz-intel-xmp-cl16-16-20-20-40-1-35v-branca-tf4d432g3200hc16fdc01-765441654570",
-      "title": "Memória RAM UDIMM TEAMGROUP T-Force Delta RGB 32GB (2x16GB) DDR4-3200MHz (Intel XMP) CL16 (16-20-20-40) 1.35V Branca",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 269.9,
-      "price_eur": 269.9,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:52:49+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:00:01+00:00",
-          "price_eur": 269.9,
-          "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "be5240e33b6d22ad",
-      "store": "Globaldata",
-      "url": "https://www.globaldata.pt/v-color-kit-32gb-2-x-16gb-ddr4-3200mhz-prism-pro-rgb-preto-cl16/TL1632816C-E6PRKWK.html",
-      "title": "V-Color Kit 32GB (2 x 16GB) DDR4 3200MHz Prism Pro RGB Preto CL16",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 269.9,
-      "price_eur": 269.9,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:46+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-26T21:53:58+00:00",
-          "price_eur": 269.9,
-          "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "24dc75822c9e214b",
-      "store": "Chipman",
-      "url": "https://chipman.pt/memorias-ram-ddr4/g-skill-kit-memoria-ram-aegis-f4-3200c16d-32gis-3200",
-      "title": "Kit Memória RAM G.SKILL Aegis F4-3200C16D-32GIS (3200 MHz - 32 GB - DIMM)",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 271.9,
-      "price_eur": 271.9,
+      "unit_price_eur": 135.9,
+      "price_eur": 271.8,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": 3200,
       "cas_latency": null,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:54:05+00:00",
+      "observed_at": "2026-12-01T13:54:30+00:00",
       "current": true,
       "history": [
         {
-          "at": "2026-11-11T13:54:08+00:00",
-          "price_eur": 258.31,
+          "at": "2026-11-13T21:54:37+00:00",
+          "price_eur": 299.8,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-23T05:54:09+00:00",
-          "price_eur": 249.9,
+          "at": "2026-11-14T21:54:57+00:00",
+          "price_eur": 313.8,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-27T05:53:58+00:00",
-          "price_eur": 244.71,
+          "at": "2026-11-15T13:54:29+00:00",
+          "price_eur": 291.8,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-28T05:54:02+00:00",
-          "price_eur": 250.15,
+          "at": "2026-11-17T13:57:12+00:00",
+          "price_eur": 281.8,
           "stock": "unknown"
         },
         {
-          "at": "2026-12-01T05:54:05+00:00",
-          "price_eur": 271.9,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "853a14211204253c",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/132492/gskill-32gb-ripjaws-v-2x16gb-ddr4-3600mhz-pc4-28800-cl18-black-f4-3600c18d-32gvk",
-      "title": "Memória RAM G.Skill 32GB Ripjaws V (2x16GB) DDR4 3600MHz PC4-28800 CL18 Black - F4-3600C18D-32GVK",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 277.41,
-      "price_eur": 277.41,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 18,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:02:01+00:00",
-          "price_eur": 273.51,
+          "at": "2026-11-23T05:54:22+00:00",
+          "price_eur": 257.8,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-16T05:55:38+00:00",
-          "price_eur": 282.9,
+          "at": "2026-11-27T05:54:35+00:00",
+          "price_eur": 253.62,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-20T05:55:37+00:00",
-          "price_eur": 283.9,
+          "at": "2026-11-28T05:54:38+00:00",
+          "price_eur": 259.26,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-24T21:55:50+00:00",
-          "price_eur": 283.0,
+          "at": "2026-12-01T05:54:31+00:00",
+          "price_eur": 281.8,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-25T13:55:58+00:00",
-          "price_eur": 282.99,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T13:55:52+00:00",
-          "price_eur": 277.41,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "2f5aa946da15a340",
-      "store": "Chipman",
-      "url": "https://chipman.pt/memorias-ram-ddr4/g-skill-memoria-ram-ripjaws-v-f4-3200c16d-32gvk-3200",
-      "title": "Memória RAM G.SKILL Ripjaws V F4-3200C16D-32GVK (3200 MHz - 32 GB - DIMM)",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 277.9,
-      "price_eur": 277.9,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": null,
-      "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:54:19+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-26T21:54:16+00:00",
-          "price_eur": 254.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-27T05:54:11+00:00",
-          "price_eur": 250.11,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:54:26+00:00",
-          "price_eur": 255.67,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:54:19+00:00",
-          "price_eur": 277.9,
+          "at": "2026-12-01T13:54:30+00:00",
+          "price_eur": 271.8,
           "stock": "unknown"
         }
       ],
@@ -1338,14 +1322,14 @@
       "title": "Memória RAM G.Skill 32GB Ripjaws V (2x 16GB) DDR4 3200MHz PC4-25600 CL16 - F4-3200C16D-32GVK",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 277.9,
-      "price_eur": 277.9,
+      "unit_price_eur": 273.9,
+      "price_eur": 273.9,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -1393,6 +1377,11 @@
           "at": "2026-12-01T05:55:57+00:00",
           "price_eur": 277.9,
           "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 273.9,
+          "stock": "unknown"
         }
       ],
       "alerted_price_eur": null
@@ -1411,7 +1400,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:53:53+00:00",
+      "observed_at": "2026-12-01T13:53:52+00:00",
       "current": true,
       "history": [
         {
@@ -1456,7 +1445,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -1507,7 +1496,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:32+00:00",
+      "observed_at": "2026-12-01T13:53:26+00:00",
       "current": true,
       "history": [
         {
@@ -1547,7 +1536,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:30+00:00",
+      "observed_at": "2026-12-01T13:53:24+00:00",
       "current": true,
       "history": [
         {
@@ -1572,7 +1561,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -1610,60 +1599,56 @@
       "alerted_price_eur": null
     },
     {
-      "id": "696f4c92420e0bc8",
-      "store": "Chipman",
-      "url": "https://chipman.pt/memorias-ram-ddr4/apacer-memoria-ram-el-16g21-gsh-3200-mhz-16-gb-dimm",
-      "title": "Memória RAM APACER EL.16G21.GSH (3200 MHz - 16 GB - DIMM)",
-      "configuration": "single_pair",
-      "units_to_buy": 2,
-      "unit_price_eur": 140.9,
-      "price_eur": 281.8,
+      "id": "853a14211204253c",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/132492/gskill-32gb-ripjaws-v-2x16gb-ddr4-3600mhz-pc4-28800-cl18-black-f4-3600c18d-32gvk",
+      "title": "Memória RAM G.Skill 32GB Ripjaws V (2x16GB) DDR4 3600MHz PC4-28800 CL18 Black - F4-3600C18D-32GVK",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 282.99,
+      "price_eur": 282.99,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": null,
-      "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:54:31+00:00",
+      "speed_mhz": null,
+      "cas_latency": 18,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
+      "comparison_only": true,
       "history": [
         {
-          "at": "2026-11-13T21:54:37+00:00",
-          "price_eur": 299.8,
+          "at": "2026-11-08T01:02:01+00:00",
+          "price_eur": 273.51,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-14T21:54:57+00:00",
-          "price_eur": 313.8,
+          "at": "2026-11-16T05:55:38+00:00",
+          "price_eur": 282.9,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-15T13:54:29+00:00",
-          "price_eur": 291.8,
+          "at": "2026-11-20T05:55:37+00:00",
+          "price_eur": 283.9,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-17T13:57:12+00:00",
-          "price_eur": 281.8,
+          "at": "2026-11-24T21:55:50+00:00",
+          "price_eur": 283.0,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-23T05:54:22+00:00",
-          "price_eur": 257.8,
+          "at": "2026-11-25T13:55:58+00:00",
+          "price_eur": 282.99,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-27T05:54:35+00:00",
-          "price_eur": 253.62,
+          "at": "2026-11-28T13:55:52+00:00",
+          "price_eur": 277.41,
           "stock": "unknown"
         },
         {
-          "at": "2026-11-28T05:54:38+00:00",
-          "price_eur": 259.26,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:54:31+00:00",
-          "price_eur": 281.8,
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 282.99,
           "stock": "unknown"
         }
       ],
@@ -1683,7 +1668,7 @@
       "speed_mhz": null,
       "cas_latency": 18,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:39+00:00",
+      "observed_at": "2026-12-01T13:54:38+00:00",
       "current": true,
       "history": [
         {
@@ -1695,6 +1680,36 @@
           "at": "2026-11-28T05:55:23+00:00",
           "price_eur": 283.0,
           "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "aaecbce734e9e839",
+      "store": "PCBox",
+      "url": "https://www.pcbox.pt/product/ad4u320016g22-sgn-adata--ad4u320016g22-sgn--16gb-ddr4-3200mhz---1x16---cl22",
+      "title": "Memória RAM ADATA Premier 16GB DDR4 3200Mhz 1x16GB",
+      "configuration": "single_pair",
+      "units_to_buy": 2,
+      "unit_price_eur": 144.89,
+      "price_eur": 289.78,
+      "stock": "out_of_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": null,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:54:15+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:00:34+00:00",
+          "price_eur": 298.0,
+          "stock": "out_of_stock"
+        },
+        {
+          "at": "2026-12-01T13:54:15+00:00",
+          "price_eur": 289.78,
+          "stock": "out_of_stock"
         }
       ],
       "alerted_price_eur": null
@@ -1713,7 +1728,7 @@
       "speed_mhz": 3200,
       "cas_latency": null,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:22+00:00",
+      "observed_at": "2026-12-01T13:54:19+00:00",
       "current": true,
       "seller_status": "marketplace",
       "seller_evidence": "page",
@@ -1819,264 +1834,20 @@
       "alerted_price_eur": null
     },
     {
-      "id": "f2523da6c8b8d01f",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/10575095/adata-dimm-32gb-ddr4-3200-2x-16gb-dual-kit-preto-ax4u-ax4u320016g16a-dtbkd35g",
-      "title": "Memória RAM Adata DIMM 32GB DDR4-3200 (2x 16GB) Dual-Kit Preto AX4U - AX4U320016G16A-DTBKD35G",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 293.99,
-      "price_eur": 293.99,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": null,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-15T13:55:42+00:00",
-          "price_eur": 293.99,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "aaecbce734e9e839",
-      "store": "PCBox",
-      "url": "https://www.pcbox.pt/product/ad4u320016g22-sgn-adata--ad4u320016g22-sgn--16gb-ddr4-3200mhz---1x16---cl22",
-      "title": "Memória RAM ADATA Premier 16GB DDR4 3200Mhz 1x16GB",
-      "configuration": "single_pair",
-      "units_to_buy": 2,
-      "unit_price_eur": 149.0,
-      "price_eur": 298.0,
-      "stock": "out_of_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": null,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:18+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:00:34+00:00",
-          "price_eur": 298.0,
-          "stock": "out_of_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "5cec0bd40a5e461a",
-      "store": "PCBox",
-      "url": "https://www.pcbox.pt/product/kf432c16bbk2-32-kingston-fury-beast--32gb-ddr4-3200mhz---2x16---cl16",
-      "title": "Memória RAM KINGSTON FURY Beast 32GB DDR4 3200Mhz (2x16GB)",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 299.0,
-      "price_eur": 299.0,
-      "stock": "out_of_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": null,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:48+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-29T21:53:44+00:00",
-          "price_eur": 299.0,
-          "stock": "out_of_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "82230a8301217522",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/78785/corsair-32gb-vengeance-rgb-pro-ddr4-3200-pc4-25600-2x16gb-cl16-cmw32gx4m2e3200c16",
-      "title": "Boa compra Memória RAM Corsair 32GB Vengeance RGB Pro DDR4 3200 PC4-25600 2x16GB CL16 - CMW32GX4M2E3200C16",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 299.9,
-      "price_eur": 299.9,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": 16,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:35:14+00:00",
-          "price_eur": 299.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-23T05:55:33+00:00",
-          "price_eur": 319.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:57+00:00",
-          "price_eur": 299.9,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "abc42735e12b63bf",
-      "store": "PCDIGA",
-      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-g-skill-ripjaws-v-32gb-2x16gb-ddr4-3600mhz-intel-xmp-cl16-16-19-19-39-1-35v-preta-f4-3600c16d-32gvkc-4713294223623",
-      "title": "Memória RAM UDIMM G.SKILL Ripjaws V 32GB (2x16GB) DDR4-3600MHz (Intel XMP) CL16 (16-19-19-39) 1.35V Preta",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 300.0,
-      "price_eur": 300.0,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:44+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:32:56+00:00",
-          "price_eur": 300.0,
-          "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "c3454d9e2ff19861",
-      "store": "KIBO",
-      "url": "https://www.kibo.pt/produto/apacer-el-16g21-gsh-memoria-ram-16gb-ddr4-3200mhz-cl22-dimm/",
-      "title": "Apacer EL.16G21.GSH Memória RAM 16GB DDR4 3200MHz CL22 DIMM",
-      "configuration": "single_pair",
-      "units_to_buy": 2,
-      "unit_price_eur": 150.75,
-      "price_eur": 301.5,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 22,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:01+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-14T13:53:33+00:00",
-          "price_eur": 301.58,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-18T14:12:33+00:00",
-          "price_eur": 301.5,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "e68e53de70a653fb",
-      "store": "Castro Electrónica",
-      "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-premier-16gb-1x16gb-ddr4-3200mhz--adata",
-      "title": "Memória RAM Premier 16GB (1x16GB) DDR4-3200MHz - ADATA",
-      "configuration": "single_pair",
-      "units_to_buy": 2,
-      "unit_price_eur": 150.89,
-      "price_eur": 301.78,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": null,
-      "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:42+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-21T05:54:24+00:00",
-          "price_eur": 301.78,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "c080468868355c83",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/137776/goodram-32gb-2x16gb-irdm-pro-3600mhz-ddr4",
-      "title": "Memória RAM Goodram 32GB (2x16GB) IRDM PRO 3600MHz DDR4 301,99€ Pc Componentes",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 301.99,
-      "price_eur": 301.99,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": null,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-25T13:55:58+00:00",
-          "price_eur": 301.99,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "2f0563d534183194",
-      "store": "Castro Electrónica",
-      "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-16gb-1x16gb-ddr4-3200mhz-cl16--afox",
-      "title": "Memória RAM 16GB (1x16GB) DDR4 3200MHZ CL16 - AFOX",
-      "configuration": "single_pair",
-      "units_to_buy": 2,
-      "unit_price_eur": 151.29,
-      "price_eur": 302.58,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Retailer catalogue price (verify product page)",
-      "observed_at": "2026-12-01T05:52:40+00:00",
-      "current": true,
-      "catalogue_only": true,
-      "history": [
-        {
-          "at": "2026-11-30T21:52:43+00:00",
-          "price_eur": 302.58,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
       "id": "3ef8edf268465fca",
       "store": "KuantoKusta comparison",
       "url": "https://www.kuantokusta.pt/p/12275093/gskill-ripjaws-v-32gb-2x16gb-ddr4-3600mhz-cl16-white",
       "title": "Memória RAM G.SKILL Ripjaws V 32GB (2x16GB) DDR4 3600MHz CL16 White",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 302.9,
-      "price_eur": 302.9,
+      "unit_price_eur": 291.9,
+      "price_eur": 291.9,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -2174,6 +1945,286 @@
           "at": "2026-12-01T05:55:57+00:00",
           "price_eur": 302.9,
           "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 291.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "f2523da6c8b8d01f",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/10575095/adata-dimm-32gb-ddr4-3200-2x-16gb-dual-kit-preto-ax4u-ax4u320016g16a-dtbkd35g",
+      "title": "Memória RAM Adata DIMM 32GB DDR4-3200 (2x 16GB) Dual-Kit Preto AX4U - AX4U320016G16A-DTBKD35G",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 293.99,
+      "price_eur": 293.99,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": null,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-15T13:55:42+00:00",
+          "price_eur": 293.99,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "22be246abb957a3e",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/12202282/goodram-rival-radiant-32gb-2x16gb-ddr4-3200mhz-cl16-red",
+      "title": "Memória RAM Goodram Rival Radiant 32GB (2x16GB) DDR4 3200MHz CL16 Red",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 297.99,
+      "price_eur": 297.99,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-22T21:55:40+00:00",
+          "price_eur": 320.49,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-26T05:55:38+00:00",
+          "price_eur": 302.99,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-26T21:56:08+00:00",
+          "price_eur": 297.0,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-29T05:55:42+00:00",
+          "price_eur": 297.99,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:57+00:00",
+          "price_eur": 326.84,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 297.99,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "5cec0bd40a5e461a",
+      "store": "PCBox",
+      "url": "https://www.pcbox.pt/product/kf432c16bbk2-32-kingston-fury-beast--32gb-ddr4-3200mhz---2x16---cl16",
+      "title": "Memória RAM KINGSTON FURY Beast 32GB DDR4 3200Mhz (2x16GB)",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 299.0,
+      "price_eur": 299.0,
+      "stock": "out_of_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": null,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:53:48+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-29T21:53:44+00:00",
+          "price_eur": 299.0,
+          "stock": "out_of_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "82230a8301217522",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/78785/corsair-32gb-vengeance-rgb-pro-ddr4-3200-pc4-25600-2x16gb-cl16-cmw32gx4m2e3200c16",
+      "title": "Boa compra Memória RAM Corsair 32GB Vengeance RGB Pro DDR4 3200 PC4-25600 2x16GB CL16 - CMW32GX4M2E3200C16",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 299.9,
+      "price_eur": 299.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": 16,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:35:14+00:00",
+          "price_eur": 299.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-23T05:55:33+00:00",
+          "price_eur": 319.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:57+00:00",
+          "price_eur": 299.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "abc42735e12b63bf",
+      "store": "PCDIGA",
+      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-g-skill-ripjaws-v-32gb-2x16gb-ddr4-3600mhz-intel-xmp-cl16-16-19-19-39-1-35v-preta-f4-3600c16d-32gvkc-4713294223623",
+      "title": "Memória RAM UDIMM G.SKILL Ripjaws V 32GB (2x16GB) DDR4-3600MHz (Intel XMP) CL16 (16-19-19-39) 1.35V Preta",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 300.0,
+      "price_eur": 300.0,
+      "stock": "in_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:53:41+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:32:56+00:00",
+          "price_eur": 300.0,
+          "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "c3454d9e2ff19861",
+      "store": "KIBO",
+      "url": "https://www.kibo.pt/produto/apacer-el-16g21-gsh-memoria-ram-16gb-ddr4-3200mhz-cl22-dimm/",
+      "title": "Apacer EL.16G21.GSH Memória RAM 16GB DDR4 3200MHz CL22 DIMM",
+      "configuration": "single_pair",
+      "units_to_buy": 2,
+      "unit_price_eur": 150.75,
+      "price_eur": 301.5,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 22,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:54:01+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-14T13:53:33+00:00",
+          "price_eur": 301.58,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-18T14:12:33+00:00",
+          "price_eur": 301.5,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "e68e53de70a653fb",
+      "store": "Castro Electrónica",
+      "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-premier-16gb-1x16gb-ddr4-3200mhz--adata",
+      "title": "Memória RAM Premier 16GB (1x16GB) DDR4-3200MHz - ADATA",
+      "configuration": "single_pair",
+      "units_to_buy": 2,
+      "unit_price_eur": 150.89,
+      "price_eur": 301.78,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": null,
+      "source": "Primary product price (HTML fallback)",
+      "observed_at": "2026-12-01T13:55:38+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-21T05:54:24+00:00",
+          "price_eur": 301.78,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "2f0563d534183194",
+      "store": "Castro Electrónica",
+      "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-16gb-1x16gb-ddr4-3200mhz-cl16--afox",
+      "title": "Memória RAM 16GB (1x16GB) DDR4 3200MHZ CL16 - AFOX",
+      "configuration": "single_pair",
+      "units_to_buy": 2,
+      "unit_price_eur": 151.29,
+      "price_eur": 302.58,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Retailer catalogue price (verify product page)",
+      "observed_at": "2026-12-01T13:52:41+00:00",
+      "current": true,
+      "catalogue_only": true,
+      "history": [
+        {
+          "at": "2026-11-30T21:52:43+00:00",
+          "price_eur": 302.58,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "c080468868355c83",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/137776/goodram-32gb-2x16gb-irdm-pro-3600mhz-ddr4",
+      "title": "Memória RAM Goodram 32GB (2x16GB) IRDM PRO 3600MHz DDR4 302,99€ Pc Componentes",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 302.99,
+      "price_eur": 302.99,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": null,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-25T13:55:58+00:00",
+          "price_eur": 301.99,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 302.99,
+          "stock": "unknown"
         }
       ],
       "alerted_price_eur": null
@@ -2192,7 +2243,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:49+00:00",
+      "observed_at": "2026-12-01T13:55:46+00:00",
       "current": true,
       "history": [
         {
@@ -2232,7 +2283,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -2283,7 +2334,7 @@
       "speed_mhz": null,
       "cas_latency": 18,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:26+00:00",
+      "observed_at": "2026-12-01T13:55:23+00:00",
       "current": true,
       "history": [
         {
@@ -2328,7 +2379,7 @@
       "speed_mhz": 3200,
       "cas_latency": null,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:08+00:00",
+      "observed_at": "2026-12-01T13:54:07+00:00",
       "current": true,
       "seller_status": "marketplace",
       "seller_evidence": "page",
@@ -2457,7 +2508,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -2480,62 +2531,6 @@
       "alerted_price_eur": null
     },
     {
-      "id": "0a586d49ec78e9c7",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/6841608/patriot-32gb-ddr4-2x16gb-3200mhz-kit-pve2432g320c8k",
-      "title": "Memória RAM Patriot 32GB DDR4 (2x16GB) 3200Mhz Kit - PVE2432G320C8K",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 316.9,
-      "price_eur": 316.9,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": null,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-09T21:56:10+00:00",
-          "price_eur": 256.41,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-17T05:55:37+00:00",
-          "price_eur": 269.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-17T13:58:27+00:00",
-          "price_eur": 274.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-23T05:55:33+00:00",
-          "price_eur": 252.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-27T05:55:51+00:00",
-          "price_eur": 247.41,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:55:51+00:00",
-          "price_eur": 252.91,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:57+00:00",
-          "price_eur": 316.9,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
       "id": "8d79df6882f066b9",
       "store": "Globaldata",
       "url": "https://www.globaldata.pt/g.skill-kit-32gb-2-x-16gb-ddr4-3600mhz-ripjaws-v-black-cl16/F4-3600C16D-32GVKC.html",
@@ -2549,7 +2544,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:07+00:00",
+      "observed_at": "2026-12-01T13:55:03+00:00",
       "current": true,
       "history": [
         {
@@ -2604,7 +2599,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -2665,7 +2660,7 @@
       "speed_mhz": null,
       "cas_latency": 18,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:01+00:00",
+      "observed_at": "2026-12-01T13:53:02+00:00",
       "current": true,
       "history": [
         {
@@ -2690,58 +2685,12 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
         {
           "at": "2026-11-08T01:02:01+00:00",
-          "price_eur": 319.9,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "fd70bb43dba38fd1",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/132642/gskill-32gb-trident-z-rgb-2x16gb-ddr4-3200mhz-cl16-black-f4-3200c16d-32gtzrx",
-      "title": "Memória RAM G.Skill 32GB Trident Z RGB (2x16GB) DDR4-3200MHz CL16 Black - F4-3200C16D-32GTZRX",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 319.9,
-      "price_eur": 319.9,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:02:01+00:00",
-          "price_eur": 303.91,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-23T05:55:33+00:00",
-          "price_eur": 293.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-27T05:55:51+00:00",
-          "price_eur": 287.91,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:55:51+00:00",
-          "price_eur": 294.31,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:57+00:00",
           "price_eur": 319.9,
           "stock": "unknown"
         }
@@ -2762,7 +2711,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer catalogue price (verify product page)",
-      "observed_at": "2026-12-01T05:52:40+00:00",
+      "observed_at": "2026-12-01T13:52:42+00:00",
       "current": true,
       "catalogue_only": true,
       "history": [
@@ -2805,6 +2754,61 @@
       "alerted_price_eur": null
     },
     {
+      "id": "ec9257bb54a05cc2",
+      "store": "Chipman",
+      "url": "https://chipman.pt/memorias-ram-ddr4/crucial-kit-memoria-ram-pro-cp2k16g4dfra32a-3200-mhz-32",
+      "title": "Kit Memória RAM CRUCIAL Pro CP2K16G4DFRA32A (3200 MHz - 32 GB - DIMM)",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 320.9,
+      "price_eur": 320.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": null,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:55:47+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:34:46+00:00",
+          "price_eur": 270.66,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-17T13:58:15+00:00",
+          "price_eur": 307.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-24T05:52:43+00:00",
+          "price_eur": 285.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:52:43+00:00",
+          "price_eur": 286.35,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-30T21:55:51+00:00",
+          "price_eur": 289.43,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:50+00:00",
+          "price_eur": 332.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:47+00:00",
+          "price_eur": 320.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
       "id": "7727f45316be6827",
       "store": "Castro Electrónica",
       "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-trident-z-rgb-32gb-2x16gb-ddr4-3600-mhz-cl18--gskill",
@@ -2818,7 +2822,7 @@
       "speed_mhz": 3600,
       "cas_latency": 18,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:36+00:00",
+      "observed_at": "2026-12-01T13:55:33+00:00",
       "current": true,
       "history": [
         {
@@ -2858,7 +2862,7 @@
       "speed_mhz": null,
       "cas_latency": null,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -2919,7 +2923,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:53+00:00",
+      "observed_at": "2026-12-01T13:55:50+00:00",
       "current": true,
       "history": [
         {
@@ -2931,6 +2935,67 @@
           "at": "2026-12-01T05:55:53+00:00",
           "price_eur": 322.99,
           "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "0a586d49ec78e9c7",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/6841608/patriot-32gb-ddr4-2x16gb-3200mhz-kit-pve2432g320c8k",
+      "title": "Memória RAM Patriot 32GB DDR4 (2x16GB) 3200Mhz Kit - PVE2432G320C8K",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 324.9,
+      "price_eur": 324.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": null,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-09T21:56:10+00:00",
+          "price_eur": 256.41,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-17T05:55:37+00:00",
+          "price_eur": 269.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-17T13:58:27+00:00",
+          "price_eur": 274.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-23T05:55:33+00:00",
+          "price_eur": 252.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:55:51+00:00",
+          "price_eur": 247.41,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:55:51+00:00",
+          "price_eur": 252.91,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:57+00:00",
+          "price_eur": 316.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 324.9,
+          "stock": "unknown"
         }
       ],
       "alerted_price_eur": null
@@ -2949,7 +3014,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -2985,7 +3050,7 @@
       "speed_mhz": null,
       "cas_latency": null,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -3058,52 +3123,6 @@
       "alerted_price_eur": null
     },
     {
-      "id": "22be246abb957a3e",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/12202282/goodram-rival-radiant-32gb-2x16gb-ddr4-3200mhz-cl16-red",
-      "title": "Memória RAM Goodram Rival Radiant 32GB (2x16GB) DDR4 3200MHz CL16 Red",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 326.84,
-      "price_eur": 326.84,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-22T21:55:40+00:00",
-          "price_eur": 320.49,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-26T05:55:38+00:00",
-          "price_eur": 302.99,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-26T21:56:08+00:00",
-          "price_eur": 297.0,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-29T05:55:42+00:00",
-          "price_eur": 297.99,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:57+00:00",
-          "price_eur": 326.84,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
       "id": "973a993c5e2fb511",
       "store": "KuantoKusta comparison",
       "url": "https://www.kuantokusta.pt/p/78771/corsair-32gb-vengeance-rgb-pro-2x-16gb-ddr4-3200mhz-pc4-25600-cl16-white-cmw32gx4m2c3200c16w",
@@ -3117,7 +3136,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -3165,96 +3184,6 @@
       "alerted_price_eur": null
     },
     {
-      "id": "b611745532dfe9d4",
-      "store": "KIBO",
-      "url": "https://www.kibo.pt/produto/corsair-vengeance-rgb-pro-cmw32gx4m2e3200c16w-kit-de-memoria-ram-32-gb-2x16-gb-ddr4-3200-mhz-cl16-branca/",
-      "title": "Corsair Vengeance RGB Pro CMW32GX4M2E3200C16W Kit de Memória RAM 32 GB (2x16 GB) DDR4 3200 MHz CL16 Branca",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 328.6,
-      "price_eur": 328.6,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:15+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-09T12:44:02+00:00",
-          "price_eur": 329.5,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-16T13:54:22+00:00",
-          "price_eur": 332.9,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-24T05:53:59+00:00",
-          "price_eur": 334.7,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-25T13:54:04+00:00",
-          "price_eur": 327.6,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-30T21:54:13+00:00",
-          "price_eur": 328.6,
-          "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "1830305537e7bbe2",
-      "store": "KIBO",
-      "url": "https://www.kibo.pt/produto/corsair-vengeance-rgb-pro-sl-cmh32gx4m2e3200c16w-memoria-ram-32-gb-2x16-gb-ddr4-3200-mhz-cl16-branca/",
-      "title": "Corsair Vengeance RGB Pro SL CMH32GX4M2E3200C16W Memória RAM 32 GB (2x16 GB) DDR4 3200 MHz CL16 Branca",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 328.6,
-      "price_eur": 328.6,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:29+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-09T12:44:17+00:00",
-          "price_eur": 329.5,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-16T13:54:35+00:00",
-          "price_eur": 332.9,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-24T05:54:10+00:00",
-          "price_eur": 334.7,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-25T13:54:16+00:00",
-          "price_eur": 327.6,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-30T21:54:27+00:00",
-          "price_eur": 328.6,
-          "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
       "id": "5bdbd564c7b3b629",
       "store": "CHIP7",
       "url": "https://chip7.pt/componentes-hardware/memoria-ram/memoria-ram-ddr4/crucial/cp2k16g4dfra32a",
@@ -3268,7 +3197,7 @@
       "speed_mhz": null,
       "cas_latency": 22,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:00+00:00",
+      "observed_at": "2026-12-01T13:53:01+00:00",
       "current": true,
       "history": [
         {
@@ -3333,7 +3262,7 @@
       "speed_mhz": 3200,
       "cas_latency": null,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:53:39+00:00",
+      "observed_at": "2026-12-01T13:53:35+00:00",
       "current": true,
       "history": [
         {
@@ -3398,7 +3327,7 @@
       "speed_mhz": null,
       "cas_latency": null,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -3444,12 +3373,12 @@
       "units_to_buy": 1,
       "unit_price_eur": 329.9,
       "price_eur": 329.9,
-      "stock": "unknown",
+      "stock": "in_stock",
       "shipping_to_pt": "unverified",
       "speed_mhz": null,
       "cas_latency": 22,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:52:51+00:00",
+      "observed_at": "2026-12-01T13:52:54+00:00",
       "current": true,
       "history": [
         {
@@ -3496,6 +3425,11 @@
           "at": "2026-11-27T13:52:53+00:00",
           "price_eur": 329.9,
           "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:52:54+00:00",
+          "price_eur": 329.9,
+          "stock": "in_stock"
         }
       ],
       "alerted_price_eur": null
@@ -3514,7 +3448,7 @@
       "speed_mhz": null,
       "cas_latency": 18,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:44+00:00",
+      "observed_at": "2026-12-01T13:55:40+00:00",
       "current": true,
       "history": [
         {
@@ -3544,7 +3478,7 @@
       "speed_mhz": null,
       "cas_latency": 18,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -3567,197 +3501,101 @@
       "alerted_price_eur": null
     },
     {
-      "id": "ec9257bb54a05cc2",
-      "store": "Chipman",
-      "url": "https://chipman.pt/memorias-ram-ddr4/crucial-kit-memoria-ram-pro-cp2k16g4dfra32a-3200-mhz-32",
-      "title": "Kit Memória RAM CRUCIAL Pro CP2K16G4DFRA32A (3200 MHz - 32 GB - DIMM)",
+      "id": "b611745532dfe9d4",
+      "store": "KIBO",
+      "url": "https://www.kibo.pt/produto/corsair-vengeance-rgb-pro-cmw32gx4m2e3200c16w-kit-de-memoria-ram-32-gb-2x16-gb-ddr4-3200-mhz-cl16-branca/",
+      "title": "Corsair Vengeance RGB Pro CMW32GX4M2E3200C16W Kit de Memória RAM 32 GB (2x16 GB) DDR4 3200 MHz CL16 Branca",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 332.9,
-      "price_eur": 332.9,
-      "stock": "unknown",
+      "unit_price_eur": 333.2,
+      "price_eur": 333.2,
+      "stock": "in_stock",
       "shipping_to_pt": "unverified",
       "speed_mhz": 3200,
-      "cas_latency": null,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:50+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:34:46+00:00",
-          "price_eur": 270.66,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-17T13:58:15+00:00",
-          "price_eur": 307.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-24T05:52:43+00:00",
-          "price_eur": 285.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-27T05:52:43+00:00",
-          "price_eur": 286.35,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-30T21:55:51+00:00",
-          "price_eur": 289.43,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:50+00:00",
-          "price_eur": 332.9,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "9a95f7a1ce6bd188",
-      "store": "PCBox",
-      "url": "https://www.pcbox.pt/product/cmg32gx4m2e3200c16-corsair-vengeance-cmg32gx4m2e3200c16--32gb-ddr4-3200mhz---2x",
-      "title": "Memória RAM CORSAIR Vengeance 32GB DDR4 3200MHz (2x16GB)",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 338.16,
-      "price_eur": 338.16,
-      "stock": "out_of_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": null,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:35+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:00:25+00:00",
-          "price_eur": 335.36,
-          "stock": "out_of_stock"
-        },
-        {
-          "at": "2026-11-09T12:44:18+00:00",
-          "price_eur": 335.56,
-          "stock": "out_of_stock"
-        },
-        {
-          "at": "2026-11-17T13:56:35+00:00",
-          "price_eur": 338.97,
-          "stock": "out_of_stock"
-        },
-        {
-          "at": "2026-11-24T05:53:17+00:00",
-          "price_eur": 340.86,
-          "stock": "out_of_stock"
-        },
-        {
-          "at": "2026-11-25T13:53:20+00:00",
-          "price_eur": 337.15,
-          "stock": "out_of_stock"
-        },
-        {
-          "at": "2026-11-30T21:53:31+00:00",
-          "price_eur": 338.16,
-          "stock": "out_of_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "cf7a93cf5c0d5658",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/10456252/kingston-32gb-fury-beast-rgb-2x16gb-ddr4-3200mhz-cl16-black-kf432c16bb12ak232",
-      "title": "Memória RAM Kingston 32GB FURY Beast RGB (2x16GB) DDR4 3200MHz CL16 Black - KF432C16BB12AK2/32",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 339.49,
-      "price_eur": 339.49,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
       "cas_latency": 16,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:54:14+00:00",
       "current": true,
-      "comparison_only": true,
       "history": [
         {
-          "at": "2026-11-08T01:02:01+00:00",
-          "price_eur": 338.99,
-          "stock": "unknown"
+          "at": "2026-11-09T12:44:02+00:00",
+          "price_eur": 329.5,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-12T21:56:44+00:00",
-          "price_eur": 340.8,
-          "stock": "unknown"
+          "at": "2026-11-16T13:54:22+00:00",
+          "price_eur": 332.9,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-14T13:56:17+00:00",
-          "price_eur": 338.99,
-          "stock": "unknown"
+          "at": "2026-11-24T05:53:59+00:00",
+          "price_eur": 334.7,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-15T21:57:55+00:00",
-          "price_eur": 340.8,
-          "stock": "unknown"
+          "at": "2026-11-25T13:54:04+00:00",
+          "price_eur": 327.6,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-18T05:55:35+00:00",
-          "price_eur": 338.99,
-          "stock": "unknown"
+          "at": "2026-11-30T21:54:13+00:00",
+          "price_eur": 328.6,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-24T05:55:37+00:00",
-          "price_eur": 340.8,
-          "stock": "unknown"
+          "at": "2026-12-01T13:54:14+00:00",
+          "price_eur": 333.2,
+          "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "1830305537e7bbe2",
+      "store": "KIBO",
+      "url": "https://www.kibo.pt/produto/corsair-vengeance-rgb-pro-sl-cmh32gx4m2e3200c16w-memoria-ram-32-gb-2x16-gb-ddr4-3200-mhz-cl16-branca/",
+      "title": "Corsair Vengeance RGB Pro SL CMH32GX4M2E3200C16W Memória RAM 32 GB (2x16 GB) DDR4 3200 MHz CL16 Branca",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 333.2,
+      "price_eur": 333.2,
+      "stock": "in_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:54:26+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-09T12:44:17+00:00",
+          "price_eur": 329.5,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-25T13:55:58+00:00",
-          "price_eur": 338.99,
-          "stock": "unknown"
+          "at": "2026-11-16T13:54:35+00:00",
+          "price_eur": 332.9,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-25T21:56:12+00:00",
-          "price_eur": 348.3,
-          "stock": "unknown"
+          "at": "2026-11-24T05:54:10+00:00",
+          "price_eur": 334.7,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-26T21:56:08+00:00",
-          "price_eur": 343.51,
-          "stock": "unknown"
+          "at": "2026-11-25T13:54:16+00:00",
+          "price_eur": 327.6,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-27T13:55:55+00:00",
-          "price_eur": 348.3,
-          "stock": "unknown"
+          "at": "2026-11-30T21:54:27+00:00",
+          "price_eur": 328.6,
+          "stock": "in_stock"
         },
         {
-          "at": "2026-11-29T05:55:42+00:00",
-          "price_eur": 343.51,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-29T13:56:31+00:00",
-          "price_eur": 348.3,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-29T21:55:53+00:00",
-          "price_eur": 343.51,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-30T21:55:59+00:00",
-          "price_eur": 348.3,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:57+00:00",
-          "price_eur": 339.49,
-          "stock": "unknown"
+          "at": "2026-12-01T13:54:26+00:00",
+          "price_eur": 333.2,
+          "stock": "in_stock"
         }
       ],
       "alerted_price_eur": null
@@ -3769,14 +3607,14 @@
       "title": "32GB RAM (2x16GB) DDR4 G.Skill Kit 3200 MHz Trident Z RGB (For AMD) CL16",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 341.9,
-      "price_eur": 341.9,
+      "unit_price_eur": 335.9,
+      "price_eur": 335.9,
       "stock": "in_stock",
       "shipping_to_pt": "unverified",
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:36+00:00",
+      "observed_at": "2026-12-01T13:53:31+00:00",
       "current": true,
       "history": [
         {
@@ -3793,238 +3631,10 @@
           "at": "2026-11-24T13:53:20+00:00",
           "price_eur": 341.9,
           "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "15b0e3c1f5b1a262",
-      "store": "Chipman",
-      "url": "https://chipman.pt/memorias-ram-ddr4/kingston-memoria-ram-fury-beast-kf436c18bbk2-32-3600",
-      "title": "Memória RAM KINGSTON FURY Beast KF436C18BBK2/32 (3600 MHz - 32 GB - DIMM)",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 342.9,
-      "price_eur": 342.9,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3600,
-      "cas_latency": null,
-      "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:29+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:34:20+00:00",
-          "price_eur": 325.76,
-          "stock": "unknown"
         },
         {
-          "at": "2026-11-20T13:55:20+00:00",
-          "price_eur": 342.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-23T05:55:12+00:00",
-          "price_eur": 324.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-27T05:55:27+00:00",
-          "price_eur": 308.61,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:55:29+00:00",
-          "price_eur": 315.47,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:29+00:00",
-          "price_eur": 342.9,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "89bce4307d4f7ad6",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/132618/gskill-32gb-trident-z-neo-rgb-2x-16gb-ddr4-3600mhz-cl16-f4-3600c16d-32gtznc",
-      "title": "Memória RAM G.Skill 32GB Trident Z Neo RGB 2x 16GB DDR4 3600MHz CL16 - F4-3600C16D-32GTZNC",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 346.89,
-      "price_eur": 346.89,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:35:14+00:00",
-          "price_eur": 318.16,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-16T05:55:38+00:00",
-          "price_eur": 347.89,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-16T13:56:22+00:00",
-          "price_eur": 347.91,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-17T05:55:37+00:00",
-          "price_eur": 347.89,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:55:51+00:00",
-          "price_eur": 343.49,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T13:55:52+00:00",
-          "price_eur": 338.35,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-29T05:55:42+00:00",
-          "price_eur": 343.49,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-29T13:56:31+00:00",
-          "price_eur": 346.89,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "6ee706f63b3aa06b",
-      "store": "Globaldata",
-      "url": "https://www.globaldata.pt/g.skill-kit-32gb-2-x-16gb-ddr4-3600mhz-trident-z-neo-rgb-cl16/F4-3600C16-32GTZNC.html",
-      "title": "G.Skill Kit 32GB (2 x 16GB) DDR4 3600MHz Trident Z Neo RGB CL16",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 346.9,
-      "price_eur": 346.9,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:38+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T04:05:05+00:00",
-          "price_eur": 347.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:55:45+00:00",
-          "price_eur": 346.9,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "1e6ef34aeafd810d",
-      "store": "KuantoKusta comparison",
-      "url": "https://www.kuantokusta.pt/p/132619/gskill-32gb-trident-z-neo-rgb-2x-16gb-ddr4-3600mhz-cl16-black-f4-3600c16d-32gtzrc",
-      "title": "Memória RAM G.Skill 32GB Trident Z Neo RGB 2x 16GB DDR4 3600MHz CL16 Black - F4-3600C16D-32GTZRC",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 347.46,
-      "price_eur": 347.46,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
-      "current": true,
-      "comparison_only": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:35:14+00:00",
-          "price_eur": 312.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:55:51+00:00",
-          "price_eur": 346.45,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-29T13:56:31+00:00",
-          "price_eur": 347.46,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "1a7925877b75dcf0",
-      "store": "CHIP7",
-      "url": "https://chip7.pt/componentes-hardware/memoria-ram/kingston/32gb-3600mhz-ddr4-cl18-dimm-kit-of-2-fury-beast-black-kf436c18bbk232",
-      "title": "32GB 3600MHZ DDR4 CL18 DIMM (KIT OF 2) FURY Beast Black  - preço válido p/ unidades em stock na CPCDI",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 347.9,
-      "price_eur": 347.9,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 18,
-      "source": "CHIP7 financing PVP — indicative, contact shop (HTML fallback)",
-      "observed_at": "2026-12-01T05:53:50+00:00",
-      "current": true,
-      "indicative_only": true,
-      "history": [
-        {
-          "at": "2026-11-08T15:17:38+00:00",
-          "price_eur": 347.9,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "bb93682775fa4f91",
-      "store": "PcComponentes",
-      "url": "https://www.pccomponentes.pt/memoria-ram-g-skill-trident-z-neo-ddr4-3600-pc4-28800-32gb-2x16gb-cl16",
-      "title": "G.Skill Trident Z Neo DDR4 3600 PC4-28800 32GB 2x16GB CL16",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 347.99,
-      "price_eur": 347.99,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3600,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:43+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T13:56:08+00:00",
-          "price_eur": 347.99,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-12T13:56:08+00:00",
-          "price_eur": 347.99,
+          "at": "2026-12-01T13:53:31+00:00",
+          "price_eur": 335.9,
           "stock": "in_stock"
         }
       ],
@@ -4037,14 +3647,14 @@
       "title": "Memória RAM Kingston 32GB Fury Beast 2x16GB DDR4 3200MHz CL16 Preto - KF432C16BB1K2/32",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 348.64,
-      "price_eur": 348.64,
+      "unit_price_eur": 341.17,
+      "price_eur": 341.17,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -4132,6 +3742,410 @@
           "at": "2026-11-30T21:55:59+00:00",
           "price_eur": 348.64,
           "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 341.17,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "15b0e3c1f5b1a262",
+      "store": "Chipman",
+      "url": "https://chipman.pt/memorias-ram-ddr4/kingston-memoria-ram-fury-beast-kf436c18bbk2-32-3600",
+      "title": "Memória RAM KINGSTON FURY Beast KF436C18BBK2/32 (3600 MHz - 32 GB - DIMM)",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 341.9,
+      "price_eur": 341.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3600,
+      "cas_latency": null,
+      "source": "Primary product price (HTML fallback)",
+      "observed_at": "2026-12-01T13:55:26+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:34:20+00:00",
+          "price_eur": 325.76,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-20T13:55:20+00:00",
+          "price_eur": 342.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-23T05:55:12+00:00",
+          "price_eur": 324.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:55:27+00:00",
+          "price_eur": 308.61,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:55:29+00:00",
+          "price_eur": 315.47,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:29+00:00",
+          "price_eur": 342.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:26+00:00",
+          "price_eur": 341.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "9a95f7a1ce6bd188",
+      "store": "PCBox",
+      "url": "https://www.pcbox.pt/product/cmg32gx4m2e3200c16-corsair-vengeance-cmg32gx4m2e3200c16--32gb-ddr4-3200mhz---2x",
+      "title": "Memória RAM CORSAIR Vengeance 32GB DDR4 3200MHz (2x16GB)",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 342.93,
+      "price_eur": 342.93,
+      "stock": "out_of_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": null,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:53:30+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:00:25+00:00",
+          "price_eur": 335.36,
+          "stock": "out_of_stock"
+        },
+        {
+          "at": "2026-11-09T12:44:18+00:00",
+          "price_eur": 335.56,
+          "stock": "out_of_stock"
+        },
+        {
+          "at": "2026-11-17T13:56:35+00:00",
+          "price_eur": 338.97,
+          "stock": "out_of_stock"
+        },
+        {
+          "at": "2026-11-24T05:53:17+00:00",
+          "price_eur": 340.86,
+          "stock": "out_of_stock"
+        },
+        {
+          "at": "2026-11-25T13:53:20+00:00",
+          "price_eur": 337.15,
+          "stock": "out_of_stock"
+        },
+        {
+          "at": "2026-11-30T21:53:31+00:00",
+          "price_eur": 338.16,
+          "stock": "out_of_stock"
+        },
+        {
+          "at": "2026-12-01T13:53:30+00:00",
+          "price_eur": 342.93,
+          "stock": "out_of_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "1e6ef34aeafd810d",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/132619/gskill-32gb-trident-z-neo-rgb-2x-16gb-ddr4-3600mhz-cl16-black-f4-3600c16d-32gtzrc",
+      "title": "Memória RAM G.Skill 32GB Trident Z Neo RGB 2x 16GB DDR4 3600MHz CL16 Black - F4-3600C16D-32GTZRC",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 344.9,
+      "price_eur": 344.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:35:14+00:00",
+          "price_eur": 312.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:55:51+00:00",
+          "price_eur": 346.45,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-29T13:56:31+00:00",
+          "price_eur": 347.46,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 344.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "89bce4307d4f7ad6",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/132618/gskill-32gb-trident-z-neo-rgb-2x-16gb-ddr4-3600mhz-cl16-f4-3600c16d-32gtznc",
+      "title": "Memória RAM G.Skill 32GB Trident Z Neo RGB 2x 16GB DDR4 3600MHz CL16 - F4-3600C16D-32GTZNC",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 346.89,
+      "price_eur": 346.89,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:35:14+00:00",
+          "price_eur": 318.16,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-16T05:55:38+00:00",
+          "price_eur": 347.89,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-16T13:56:22+00:00",
+          "price_eur": 347.91,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-17T05:55:37+00:00",
+          "price_eur": 347.89,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:55:51+00:00",
+          "price_eur": 343.49,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T13:55:52+00:00",
+          "price_eur": 338.35,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-29T05:55:42+00:00",
+          "price_eur": 343.49,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-29T13:56:31+00:00",
+          "price_eur": 346.89,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "6ee706f63b3aa06b",
+      "store": "Globaldata",
+      "url": "https://www.globaldata.pt/g.skill-kit-32gb-2-x-16gb-ddr4-3600mhz-trident-z-neo-rgb-cl16/F4-3600C16-32GTZNC.html",
+      "title": "G.Skill Kit 32GB (2 x 16GB) DDR4 3600MHz Trident Z Neo RGB CL16",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 346.9,
+      "price_eur": 346.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:55:35+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T04:05:05+00:00",
+          "price_eur": 347.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:55:45+00:00",
+          "price_eur": 346.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "1a7925877b75dcf0",
+      "store": "CHIP7",
+      "url": "https://chip7.pt/componentes-hardware/memoria-ram/kingston/32gb-3600mhz-ddr4-cl18-dimm-kit-of-2-fury-beast-black-kf436c18bbk232",
+      "title": "32GB 3600MHZ DDR4 CL18 DIMM (KIT OF 2) FURY Beast Black  - preço válido p/ unidades em stock na CPCDI",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 347.9,
+      "price_eur": 347.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 18,
+      "source": "CHIP7 financing PVP — indicative, contact shop (HTML fallback)",
+      "observed_at": "2026-12-01T13:53:49+00:00",
+      "current": true,
+      "indicative_only": true,
+      "history": [
+        {
+          "at": "2026-11-08T15:17:38+00:00",
+          "price_eur": 347.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "bb93682775fa4f91",
+      "store": "PcComponentes",
+      "url": "https://www.pccomponentes.pt/memoria-ram-g-skill-trident-z-neo-ddr4-3600-pc4-28800-32gb-2x16gb-cl16",
+      "title": "G.Skill Trident Z Neo DDR4 3600 PC4-28800 32GB 2x16GB CL16",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 347.99,
+      "price_eur": 347.99,
+      "stock": "in_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3600,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:55:39+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T13:56:08+00:00",
+          "price_eur": 347.99,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-12T13:56:08+00:00",
+          "price_eur": 347.99,
+          "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "cf7a93cf5c0d5658",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/10456252/kingston-32gb-fury-beast-rgb-2x16gb-ddr4-3200mhz-cl16-black-kf432c16bb12ak232",
+      "title": "Memória RAM Kingston 32GB FURY Beast RGB (2x16GB) DDR4 3200MHz CL16 Black - KF432C16BB12AK2/32",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 348.3,
+      "price_eur": 348.3,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:02:01+00:00",
+          "price_eur": 338.99,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-12T21:56:44+00:00",
+          "price_eur": 340.8,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-14T13:56:17+00:00",
+          "price_eur": 338.99,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-15T21:57:55+00:00",
+          "price_eur": 340.8,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-18T05:55:35+00:00",
+          "price_eur": 338.99,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-24T05:55:37+00:00",
+          "price_eur": 340.8,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-25T13:55:58+00:00",
+          "price_eur": 338.99,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-25T21:56:12+00:00",
+          "price_eur": 348.3,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-26T21:56:08+00:00",
+          "price_eur": 343.51,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T13:55:55+00:00",
+          "price_eur": 348.3,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-29T05:55:42+00:00",
+          "price_eur": 343.51,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-29T13:56:31+00:00",
+          "price_eur": 348.3,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-29T21:55:53+00:00",
+          "price_eur": 343.51,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-30T21:55:59+00:00",
+          "price_eur": 348.3,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:57+00:00",
+          "price_eur": 339.49,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 348.3,
+          "stock": "unknown"
         }
       ],
       "alerted_price_eur": null
@@ -4150,7 +4164,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:55:33+00:00",
+      "observed_at": "2026-12-01T13:55:30+00:00",
       "current": true,
       "history": [
         {
@@ -4175,7 +4189,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:53:25+00:00",
+      "observed_at": "2026-12-01T13:53:19+00:00",
       "current": true,
       "history": [
         {
@@ -4252,6 +4266,56 @@
       "alerted_price_eur": null
     },
     {
+      "id": "a6dc2d0e36929b44",
+      "store": "Chipman",
+      "url": "https://chipman.pt/memorias-ram-ddr4/kingston-kit-memoria-ram-fury-beast-kf432c16bbk2-32",
+      "title": "Kit Memória RAM KINGSTON FURY Beast KF432C16BBK2/32 (3200 MHz - 32 GB - DIMM)",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 361.9,
+      "price_eur": 361.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": null,
+      "source": "Primary product price (HTML fallback)",
+      "observed_at": "2026-12-01T13:53:03+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:32:38+00:00",
+          "price_eur": 324.81,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-19T05:53:04+00:00",
+          "price_eur": 341.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-23T05:53:00+00:00",
+          "price_eur": 327.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:53:03+00:00",
+          "price_eur": 324.81,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:53:02+00:00",
+          "price_eur": 374.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:53:03+00:00",
+          "price_eur": 361.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
       "id": "66f3bcb68f1f1602",
       "store": "Castro Electrónica",
       "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-dimm-fury-beast-32gb-2x16gb-ddr4-3600mhz-intel-xmp-cl18--kingston",
@@ -4265,7 +4329,7 @@
       "speed_mhz": null,
       "cas_latency": 18,
       "source": "Retailer catalogue price (verify product page)",
-      "observed_at": "2026-12-01T05:52:40+00:00",
+      "observed_at": "2026-12-01T13:52:42+00:00",
       "current": true,
       "catalogue_only": true,
       "history": [
@@ -4311,7 +4375,7 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:25+00:00",
+      "observed_at": "2026-12-01T13:55:22+00:00",
       "current": true,
       "history": [
         {
@@ -4348,20 +4412,86 @@
       "alerted_price_eur": null
     },
     {
+      "id": "9117f204f91f65e4",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/10433545/patriot-viper-steel-pvsr432g360c8k-32gb-2x16gb-ddr4-3600mhz",
+      "title": "Memória RAM Patriot Viper Steel Pvsr432g360c8k 32gb 2x16gb DDR4 3600mhz",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 371.14,
+      "price_eur": 371.14,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": null,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T13:55:53+00:00",
+      "current": true,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 371.14,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "72ea91ca3a835984",
+      "store": "KIBO",
+      "url": "https://www.kibo.pt/produto/kingston-32gb-3200mhz-ddr4-cl16-dimm-kit-of-2-1gx8-fury-beast-black/",
+      "title": "Kingston FURY Beast KF432C16BB1K2/32 Memória RAM DDR4 32 GB (2x16 GB) 3200 MT/s CL16 Preta",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 373.0,
+      "price_eur": 373.0,
+      "stock": "in_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:52:58+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:00:07+00:00",
+          "price_eur": 373.0,
+          "stock": "in_stock"
+        },
+        {
+          "at": "2026-11-11T13:53:06+00:00",
+          "price_eur": 424.6,
+          "stock": "in_stock"
+        },
+        {
+          "at": "2026-11-17T13:53:53+00:00",
+          "price_eur": 430.2,
+          "stock": "in_stock"
+        },
+        {
+          "at": "2026-11-19T13:52:55+00:00",
+          "price_eur": 373.0,
+          "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
       "id": "1bf719c26b052d7d",
       "store": "Castro Electrónica",
       "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-vengeance-rgb-pro-32gb-2x16gb-ddr4-3200mhz-cl16-preto--corsair",
       "title": "Memória RAM Vengeance RGB Pro 32GB (2x16GB) DDR4-3200MHz CL16 (Preto) - CORSAIR",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 371.09,
-      "price_eur": 371.09,
+      "unit_price_eur": 374.69,
+      "price_eur": 374.69,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer catalogue price (verify product page)",
-      "observed_at": "2026-12-01T05:52:40+00:00",
+      "observed_at": "2026-12-01T13:52:42+00:00",
       "current": true,
       "catalogue_only": true,
       "history": [
@@ -4399,90 +4529,10 @@
           "at": "2026-11-27T13:52:41+00:00",
           "price_eur": 371.09,
           "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "72ea91ca3a835984",
-      "store": "KIBO",
-      "url": "https://www.kibo.pt/produto/kingston-32gb-3200mhz-ddr4-cl16-dimm-kit-of-2-1gx8-fury-beast-black/",
-      "title": "Kingston FURY Beast KF432C16BB1K2/32 Memória RAM DDR4 32 GB (2x16 GB) 3200 MT/s CL16 Preta",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 373.0,
-      "price_eur": 373.0,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:52:55+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:00:07+00:00",
-          "price_eur": 373.0,
-          "stock": "in_stock"
         },
         {
-          "at": "2026-11-11T13:53:06+00:00",
-          "price_eur": 424.6,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-17T13:53:53+00:00",
-          "price_eur": 430.2,
-          "stock": "in_stock"
-        },
-        {
-          "at": "2026-11-19T13:52:55+00:00",
-          "price_eur": 373.0,
-          "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "a6dc2d0e36929b44",
-      "store": "Chipman",
-      "url": "https://chipman.pt/memorias-ram-ddr4/kingston-kit-memoria-ram-fury-beast-kf432c16bbk2-32",
-      "title": "Kit Memória RAM KINGSTON FURY Beast KF432C16BBK2/32 (3200 MHz - 32 GB - DIMM)",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 374.9,
-      "price_eur": 374.9,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": null,
-      "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:53:02+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:32:38+00:00",
-          "price_eur": 324.81,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-19T05:53:04+00:00",
-          "price_eur": 341.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-23T05:53:00+00:00",
-          "price_eur": 327.9,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-27T05:53:03+00:00",
-          "price_eur": 324.81,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:53:02+00:00",
-          "price_eur": 374.9,
+          "at": "2026-12-01T13:52:42+00:00",
+          "price_eur": 374.69,
           "stock": "unknown"
         }
       ],
@@ -4502,7 +4552,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:43+00:00",
+      "observed_at": "2026-12-01T13:53:56+00:00",
       "current": true,
       "history": [
         {
@@ -4520,14 +4570,14 @@
       "title": "Memória RAM Kingston Pack 2x 16GB (32GB) DDR4 CL16 3600Mhz Fury Renegade - KF436C16RB12K2/32",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 399.26,
-      "price_eur": 399.26,
+      "unit_price_eur": 381.89,
+      "price_eur": 381.89,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
-      "observed_at": "2026-12-01T05:55:57+00:00",
+      "observed_at": "2026-12-01T13:55:53+00:00",
       "current": true,
       "comparison_only": true,
       "history": [
@@ -4645,75 +4695,10 @@
           "at": "2026-11-30T21:55:59+00:00",
           "price_eur": 399.26,
           "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "11213f9084807b8f",
-      "store": "PCDIGA",
-      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-dimm-kingston-fury-beast-32gb-2x16gb-ddr4-3200mhz-intel-xmp-cl16-16-18-18-1-35v-preta-kf432c16bb1k2-32-740617319873/",
-      "title": "Memória RAM UDIMM Kingston Fury Beast 32GB (2x16GB) DDR4-3200MHz (Intel XMP) CL16 (16-18-18) 1.35V Preta",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 423.5,
-      "price_eur": 423.5,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 16,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:37+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-09T12:45:11+00:00",
-          "price_eur": 423.5,
-          "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "42a43a5fd98e7836",
-      "store": "Chipman",
-      "url": "https://chipman.pt/memorias-ram-ddr4/kingston-memoria-ram-kvr32n22s8-16-3200-mhz-gb-dimm",
-      "title": "Memória RAM KINGSTON KVR32N22S8/16 (3200 MHz - 16 GB - DIMM)",
-      "configuration": "single_pair",
-      "units_to_buy": 2,
-      "unit_price_eur": 214.9,
-      "price_eur": 429.8,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": null,
-      "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:16+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:34:05+00:00",
-          "price_eur": 408.32,
-          "stock": "unknown"
         },
         {
-          "at": "2026-11-23T05:55:01+00:00",
-          "price_eur": 393.8,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-27T05:55:14+00:00",
-          "price_eur": 386.82,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:55:19+00:00",
-          "price_eur": 395.42,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:16+00:00",
-          "price_eur": 429.8,
+          "at": "2026-12-01T13:55:53+00:00",
+          "price_eur": 381.89,
           "stock": "unknown"
         }
       ],
@@ -4726,14 +4711,14 @@
       "title": "Memória RAM KINGSTON FURY Beast RGB KF432C16BB12AK2/32 (3200 MHz - 32 GB - DIMM)",
       "configuration": "kit",
       "units_to_buy": 1,
-      "unit_price_eur": 429.9,
-      "price_eur": 429.9,
+      "unit_price_eur": 398.9,
+      "price_eur": 398.9,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": 3200,
       "cas_latency": null,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:53:37+00:00",
+      "observed_at": "2026-12-01T13:53:33+00:00",
       "current": true,
       "history": [
         {
@@ -4760,30 +4745,10 @@
           "at": "2026-12-01T05:53:37+00:00",
           "price_eur": 429.9,
           "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "c66c15c034004d6d",
-      "store": "KIBO",
-      "url": "https://www.kibo.pt/produto/crucial-pro-cp16g4dfra32a-memoria-ram-ddr4-16-gb-dimm-288-pinos-3200-mhz-cl22/",
-      "title": "Crucial Pro CP16G4DFRA32A Memória RAM DDR4 16 GB DIMM 288 pinos 3200 MHz CL22",
-      "configuration": "single_pair",
-      "units_to_buy": 2,
-      "unit_price_eur": 215.8,
-      "price_eur": 431.6,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3200,
-      "cas_latency": 22,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:34+00:00",
-      "current": true,
-      "history": [
+        },
         {
-          "at": "2026-11-24T13:53:18+00:00",
-          "price_eur": 431.6,
+          "at": "2026-12-01T13:53:33+00:00",
+          "price_eur": 398.9,
           "stock": "unknown"
         }
       ],
@@ -4796,14 +4761,14 @@
       "title": "Memória RAM KINGSTON FURY Beast (3200 MHz - 16 GB - DIMM)",
       "configuration": "single_pair",
       "units_to_buy": 2,
-      "unit_price_eur": 216.9,
-      "price_eur": 433.8,
+      "unit_price_eur": 201.9,
+      "price_eur": 403.8,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": 3200,
       "cas_latency": null,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:00+00:00",
+      "observed_at": "2026-12-01T13:54:57+00:00",
       "current": true,
       "history": [
         {
@@ -4830,6 +4795,161 @@
           "at": "2026-11-28T13:55:04+00:00",
           "price_eur": 433.8,
           "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:54:57+00:00",
+          "price_eur": 403.8,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "11213f9084807b8f",
+      "store": "PCDIGA",
+      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-dimm-kingston-fury-beast-32gb-2x16gb-ddr4-3200mhz-intel-xmp-cl16-16-18-18-1-35v-preta-kf432c16bb1k2-32-740617319873/",
+      "title": "Memória RAM UDIMM Kingston Fury Beast 32GB (2x16GB) DDR4-3200MHz (Intel XMP) CL16 (16-18-18) 1.35V Preta",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 423.5,
+      "price_eur": 423.5,
+      "stock": "in_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:54:36+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-09T12:45:11+00:00",
+          "price_eur": 423.5,
+          "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "42a43a5fd98e7836",
+      "store": "Chipman",
+      "url": "https://chipman.pt/memorias-ram-ddr4/kingston-memoria-ram-kvr32n22s8-16-3200-mhz-gb-dimm",
+      "title": "Memória RAM KINGSTON KVR32N22S8/16 (3200 MHz - 16 GB - DIMM)",
+      "configuration": "single_pair",
+      "units_to_buy": 2,
+      "unit_price_eur": 213.9,
+      "price_eur": 427.8,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": null,
+      "source": "Primary product price (HTML fallback)",
+      "observed_at": "2026-12-01T13:55:13+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:34:05+00:00",
+          "price_eur": 408.32,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-23T05:55:01+00:00",
+          "price_eur": 393.8,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:55:14+00:00",
+          "price_eur": 386.82,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:55:19+00:00",
+          "price_eur": 395.42,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:16+00:00",
+          "price_eur": 429.8,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:13+00:00",
+          "price_eur": 427.8,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "c66c15c034004d6d",
+      "store": "KIBO",
+      "url": "https://www.kibo.pt/produto/crucial-pro-cp16g4dfra32a-memoria-ram-ddr4-16-gb-dimm-288-pinos-3200-mhz-cl22/",
+      "title": "Crucial Pro CP16G4DFRA32A Memória RAM DDR4 16 GB DIMM 288 pinos 3200 MHz CL22",
+      "configuration": "single_pair",
+      "units_to_buy": 2,
+      "unit_price_eur": 215.8,
+      "price_eur": 431.6,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": 22,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:53:28+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-24T13:53:18+00:00",
+          "price_eur": 431.6,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "308caff3b791fcee",
+      "store": "Chipman",
+      "url": "https://chipman.pt/memorias-ram-ddr4/kingston-memoria-ram-fury-beast-kf436c18bb-16-3600-mhz",
+      "title": "Memória RAM KINGSTON FURY Beast KF436C18BB/16 (3600 MHz - 16 GB - DIMM)",
+      "configuration": "single_pair",
+      "units_to_buy": 2,
+      "unit_price_eur": 217.9,
+      "price_eur": 435.8,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3600,
+      "cas_latency": null,
+      "source": "Primary product price (HTML fallback)",
+      "observed_at": "2026-12-01T13:55:05+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:33:57+00:00",
+          "price_eur": 478.62,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-23T05:54:54+00:00",
+          "price_eur": 461.8,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:55:07+00:00",
+          "price_eur": 453.42,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:55:12+00:00",
+          "price_eur": 463.5,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:08+00:00",
+          "price_eur": 503.8,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:05+00:00",
+          "price_eur": 435.8,
+          "stock": "unknown"
         }
       ],
       "alerted_price_eur": null
@@ -4848,7 +4968,7 @@
       "speed_mhz": null,
       "cas_latency": null,
       "source": "Product price metadata (HTML fallback)",
-      "observed_at": "2026-12-01T05:54:10+00:00",
+      "observed_at": "2026-12-01T13:54:09+00:00",
       "current": true,
       "history": [
         {
@@ -4890,51 +5010,6 @@
       "alerted_price_eur": null
     },
     {
-      "id": "308caff3b791fcee",
-      "store": "Chipman",
-      "url": "https://chipman.pt/memorias-ram-ddr4/kingston-memoria-ram-fury-beast-kf436c18bb-16-3600-mhz",
-      "title": "Memória RAM KINGSTON FURY Beast KF436C18BB/16 (3600 MHz - 16 GB - DIMM)",
-      "configuration": "single_pair",
-      "units_to_buy": 2,
-      "unit_price_eur": 251.9,
-      "price_eur": 503.8,
-      "stock": "unknown",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": 3600,
-      "cas_latency": null,
-      "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:08+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-08T01:33:57+00:00",
-          "price_eur": 478.62,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-23T05:54:54+00:00",
-          "price_eur": 461.8,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-27T05:55:07+00:00",
-          "price_eur": 453.42,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-11-28T05:55:12+00:00",
-          "price_eur": 463.5,
-          "stock": "unknown"
-        },
-        {
-          "at": "2026-12-01T05:55:08+00:00",
-          "price_eur": 503.8,
-          "stock": "unknown"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
       "id": "87ce83bc37100f72",
       "store": "PCDIGA",
       "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-kingston-fury-32gb-2x16gb-ddr4-3200mhz-intel-xmp-cl16-16-20-20-1-35v-preta-kf432c16bbk2-32-740617319842",
@@ -4948,37 +5023,12 @@
       "speed_mhz": null,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:11+00:00",
+      "observed_at": "2026-12-01T13:54:10+00:00",
       "current": true,
       "history": [
         {
           "at": "2026-11-09T12:44:50+00:00",
           "price_eur": 526.9,
-          "stock": "in_stock"
-        }
-      ],
-      "alerted_price_eur": null
-    },
-    {
-      "id": "43738c00e70115dd",
-      "store": "PCDIGA",
-      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-kingston-fury-beast-32gb-2x16gb-ddr4-3600mhz-intel-xmp-cl18-18-22-22-1-35v-preta-kf436c18bbk2-32-740617319743",
-      "title": "Memória RAM UDIMM Kingston Fury Beast 32GB (2x16GB) DDR4-3600MHz (Intel XMP) CL18 (18-22-22) 1.35V Preta",
-      "configuration": "kit",
-      "units_to_buy": 1,
-      "unit_price_eur": 558.5,
-      "price_eur": 558.5,
-      "stock": "in_stock",
-      "shipping_to_pt": "unverified",
-      "speed_mhz": null,
-      "cas_latency": 18,
-      "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:54:25+00:00",
-      "current": true,
-      "history": [
-        {
-          "at": "2026-11-09T12:45:00+00:00",
-          "price_eur": 558.5,
           "stock": "in_stock"
         }
       ],
@@ -4991,14 +5041,14 @@
       "title": "Memória RAM KINGSTON FURY Beast RGB KF432C16BB2A/16 (3200 MHz - 16 GB - DIMM)",
       "configuration": "single_pair",
       "units_to_buy": 2,
-      "unit_price_eur": 285.9,
-      "price_eur": 571.8,
+      "unit_price_eur": 275.9,
+      "price_eur": 551.8,
       "stock": "unknown",
       "shipping_to_pt": "unverified",
       "speed_mhz": 3200,
       "cas_latency": null,
       "source": "Primary product price (HTML fallback)",
-      "observed_at": "2026-12-01T05:55:34+00:00",
+      "observed_at": "2026-12-01T13:55:31+00:00",
       "current": true,
       "history": [
         {
@@ -5035,6 +5085,36 @@
           "at": "2026-12-01T05:55:34+00:00",
           "price_eur": 571.8,
           "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T13:55:31+00:00",
+          "price_eur": 551.8,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "43738c00e70115dd",
+      "store": "PCDIGA",
+      "url": "https://www.pcdiga.com/componentes/memorias-ram/memorias-ram-ddr4/memoria-ram-udimm-kingston-fury-beast-32gb-2x16gb-ddr4-3600mhz-intel-xmp-cl18-18-22-22-1-35v-preta-kf436c18bbk2-32-740617319743",
+      "title": "Memória RAM UDIMM Kingston Fury Beast 32GB (2x16GB) DDR4-3600MHz (Intel XMP) CL18 (18-22-22) 1.35V Preta",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 558.5,
+      "price_eur": 558.5,
+      "stock": "in_stock",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 18,
+      "source": "Retailer product JSON-LD",
+      "observed_at": "2026-12-01T13:54:22+00:00",
+      "current": true,
+      "history": [
+        {
+          "at": "2026-11-09T12:45:00+00:00",
+          "price_eur": 558.5,
+          "stock": "in_stock"
         }
       ],
       "alerted_price_eur": null
@@ -5053,7 +5133,7 @@
       "speed_mhz": 3200,
       "cas_latency": 16,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:54+00:00",
+      "observed_at": "2026-12-01T13:53:53+00:00",
       "current": true,
       "seller_status": "Worten",
       "seller_evidence": "page",
@@ -5106,7 +5186,7 @@
       "speed_mhz": 3200,
       "cas_latency": null,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:53:47+00:00",
+      "observed_at": "2026-12-01T13:53:45+00:00",
       "current": true,
       "history": [
         {
@@ -5131,7 +5211,7 @@
       "speed_mhz": null,
       "cas_latency": null,
       "source": "Retailer product JSON-LD",
-      "observed_at": "2026-12-01T05:52:59+00:00",
+      "observed_at": "2026-12-01T13:53:00+00:00",
       "current": true,
       "history": [
         {
@@ -5949,6 +6029,46 @@
       "alerted_price_eur": null
     },
     {
+      "id": "2f5aa946da15a340",
+      "store": "Chipman",
+      "url": "https://chipman.pt/memorias-ram-ddr4/g-skill-memoria-ram-ripjaws-v-f4-3200c16d-32gvk-3200",
+      "title": "Memória RAM G.SKILL Ripjaws V F4-3200C16D-32GVK (3200 MHz - 32 GB - DIMM)",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 277.9,
+      "price_eur": 277.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": 3200,
+      "cas_latency": null,
+      "source": "Primary product price (HTML fallback)",
+      "observed_at": "2026-12-01T05:54:19+00:00",
+      "current": false,
+      "history": [
+        {
+          "at": "2026-11-26T21:54:16+00:00",
+          "price_eur": 254.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:54:11+00:00",
+          "price_eur": 250.11,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:54:26+00:00",
+          "price_eur": 255.67,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:54:19+00:00",
+          "price_eur": 277.9,
+          "stock": "unknown"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
       "id": "20099064d5837ed7",
       "store": "Castro Electrónica",
       "url": "https://www.castroelectronica.pt/pt/product/memoria-ram-aegis-32gb-2x16gb-ddr4-3200-mhz-cl16--gskill",
@@ -6433,6 +6553,52 @@
           "at": "2026-11-25T13:54:29+00:00",
           "price_eur": 318.8,
           "stock": "in_stock"
+        }
+      ],
+      "alerted_price_eur": null
+    },
+    {
+      "id": "fd70bb43dba38fd1",
+      "store": "KuantoKusta comparison",
+      "url": "https://www.kuantokusta.pt/p/132642/gskill-32gb-trident-z-rgb-2x16gb-ddr4-3200mhz-cl16-black-f4-3200c16d-32gtzrx",
+      "title": "Memória RAM G.Skill 32GB Trident Z RGB (2x16GB) DDR4-3200MHz CL16 Black - F4-3200C16D-32GTZRX",
+      "configuration": "kit",
+      "units_to_buy": 1,
+      "unit_price_eur": 319.9,
+      "price_eur": 319.9,
+      "stock": "unknown",
+      "shipping_to_pt": "unverified",
+      "speed_mhz": null,
+      "cas_latency": 16,
+      "source": "Comparison lowest advertised price, merchant/stock/shipping not verified",
+      "observed_at": "2026-12-01T05:55:57+00:00",
+      "current": false,
+      "comparison_only": true,
+      "history": [
+        {
+          "at": "2026-11-08T01:02:01+00:00",
+          "price_eur": 303.91,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-23T05:55:33+00:00",
+          "price_eur": 293.9,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-27T05:55:51+00:00",
+          "price_eur": 287.91,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-11-28T05:55:51+00:00",
+          "price_eur": 294.31,
+          "stock": "unknown"
+        },
+        {
+          "at": "2026-12-01T05:55:57+00:00",
+          "price_eur": 319.9,
+          "stock": "unknown"
         }
       ],
       "alerted_price_eur": null
@@ -7569,7 +7735,7 @@
     {
       "source": "El Shop category",
       "status": "ok",
-      "found": 2,
+      "found": 3,
       "priced_cards": 1
     },
     {
@@ -7597,56 +7763,56 @@
       "source": "El Shop product",
       "status": "configuration_unverified",
       "sample": {
-        "url": "https://elshop.es/en/5013-kingston-fury-impact-16-gb-ddr4-3200-mhz-cl20-so-dimm.html",
-        "heading": "Kingston FURY Impact 16 GB DDR4 3200 MHz CL20 SO-DIMM",
+        "url": "https://elshop.es/en/4985-kingston-technology-valueram-16-gb-ddr4-3200-mhz-cl22-so-dimm-kvr32s22d8-16.html",
+        "heading": "Kingston Technology ValueRAM 16 GB DDR4 3200 MHz CL22 SO-DIMM",
         "price_nodes": [
           [
             "div",
             "product__prices js-product-prices",
             "",
-            "Price: €313.49 Tax included"
+            "Price: €194.49 Tax included"
           ],
           [
             "div",
             "product__prices-block",
             "",
-            "Price: €313.49 Tax included"
+            "Price: €194.49 Tax included"
           ],
           [
             "div",
             "product__prices-inline product__prices-inline--small-gap",
             "",
-            "Price: €313.49"
+            "Price: €194.49"
           ],
           [
             "div",
             "product__price",
             "",
-            "Price: €313.49"
+            "Price: €194.49"
           ],
           [
             "div",
             "product-miniature__prices",
             "",
-            "€309.99"
+            "€191.99"
           ],
           [
             "div",
             "product-miniature__price",
             "",
-            "€309.99"
+            "€191.99"
           ],
           [
             "div",
             "product-miniature__prices",
             "",
-            "€307.49"
+            "€200.99"
           ]
         ],
         "price_meta": [
           [
             "product:pretax_price:amount",
-            "259.0826"
+            "160.7355"
           ],
           [
             "product:pretax_price:currency",
@@ -7654,7 +7820,7 @@
           ],
           [
             "product:price:amount",
-            "313.49"
+            "194.49"
           ],
           [
             "product:price:currency",
@@ -7718,17 +7884,7 @@
       }
     },
     {
-      "source": "Chipman product",
-      "status": "configuration_unverified",
-      "sample": {
-        "url": "https://chipman.pt/memorias-ram-ddr4/g-skill-memoria-ram-aegis-f4-3200c16d-16gis-3200-mhz-16",
-        "heading": "Memória RAM G.SKILL Aegis F4-3200C16D-16GIS (3200 MHz - 16 GB - DIMM)",
-        "price_nodes": [],
-        "price_meta": []
-      }
-    },
-    {
-      "source": "You Get product",
+      "source": "El Shop product",
       "status": "configuration_unverified"
     },
     {
@@ -7767,6 +7923,20 @@
       }
     },
     {
+      "source": "Chipman product",
+      "status": "configuration_unverified",
+      "sample": {
+        "url": "https://chipman.pt/memorias-ram-ddr4/g-skill-memoria-ram-aegis-f4-3200c16d-16gis-3200-mhz-16",
+        "heading": "Memória RAM G.SKILL Aegis F4-3200C16D-16GIS (3200 MHz - 16 GB - DIMM)",
+        "price_nodes": [],
+        "price_meta": []
+      }
+    },
+    {
+      "source": "You Get product",
+      "status": "configuration_unverified"
+    },
+    {
       "source": "PCBox product",
       "status": "configuration_unverified",
       "sample": {
@@ -7776,7 +7946,7 @@
         "price_meta": [
           [
             "product:price:amount",
-            "153.61"
+            "155"
           ],
           [
             "product:price:currency",
@@ -7784,7 +7954,7 @@
           ],
           [
             "product:original_price:amount",
-            "153.61"
+            "155"
           ]
         ]
       }
@@ -7836,7 +8006,7 @@
             "div",
             "prod-list-price-wrapper",
             "",
-            "86,49 € Loja: 91,00 €"
+            "1305,99 € Loja: 1371,50 €"
           ]
         ],
         "price_meta": []
@@ -7844,6 +8014,10 @@
     },
     {
       "source": "Globaldata product",
+      "status": "configuration_unverified"
+    },
+    {
+      "source": "Chipman product",
       "status": "configuration_unverified"
     },
     {
@@ -8030,10 +8204,6 @@
     },
     {
       "source": "Castro Electrónica product",
-      "status": "configuration_unverified"
-    },
-    {
-      "source": "Chipman product",
       "status": "configuration_unverified"
     },
     {
